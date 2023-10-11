@@ -25,7 +25,9 @@ When you are done with your commits you can push it to your new branch and visit
 Fill in all fields
 <img width="959" alt="image" src="https://github.com/dothidden/writeups/assets/64088463/44174ec9-020c-4347-89ce-54059e4bbc0c">
 
+## Step 7
 
+If your pull request is accepted, the issue and the branch will be closed automatically.
 
 # Commit format
 
