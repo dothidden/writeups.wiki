@@ -17,6 +17,18 @@ Create de branch by clicking here
 <img width="1280" alt="image" src="https://github.com/dothidden/writeups/assets/64088463/f38e2dcf-2cbf-45f0-a8d7-2d362b0d841f">
 
 
+## Step 5 
+When you are done with your commits you can push it to your new branch and visit Github again
+<img width="959" alt="image" src="https://github.com/dothidden/writeups/assets/64088463/dea98311-c3e3-4b25-b8a8-43d085a30418">
+
+## Step 6
+Fill in all fields
+<img width="959" alt="image" src="https://github.com/dothidden/writeups/assets/64088463/44174ec9-020c-4347-89ce-54059e4bbc0c">
+
 
 
 # Commit format
+
+Please use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) for your commits !
+
+<img width="386" alt="image" src="https://github.com/dothidden/writeups/assets/64088463/9c08c7e8-0af3-4ade-9f40-ca7b63b4142b">
