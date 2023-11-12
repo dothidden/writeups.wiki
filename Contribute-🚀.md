@@ -34,3 +34,12 @@ If your pull request is accepted, the issue and the branch will be closed automa
 Please use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) for your commits !
 
 <img width="386" alt="image" src="https://github.com/dothidden/writeups/assets/64088463/9c08c7e8-0af3-4ade-9f40-ca7b63b4142b">
+
+# Adding new CTFs and writeups
+
+Use the standard Hugo commands for creating new content:
+
+```
+hugo new --kind ctf <ctf_name>
+hugo new <ctf_name>/<writeup_name>.md
+```
