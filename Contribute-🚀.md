@@ -42,4 +42,8 @@ Use the standard Hugo commands for creating new content:
 ```
 hugo new --kind ctf <ctf_name>
 hugo new <ctf_name>/<writeup_name>.md
+# test hugo site locally:
+hugo server
+# might need this sometimes:
+hugo server --disableFastRender
 ```
