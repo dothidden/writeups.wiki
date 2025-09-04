@@ -37,11 +37,10 @@ Please use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/
 
 # Adding new CTFs and writeups
 
-Use the standard Hugo commands for creating new content:
+To add new CTFs and writeups use the `create.sh` script (only available on Linux). You can type titles with spaces, the script will automatically manage the naming of files and folders.
 
+After completing the changes test the website with the following commands:
 ```
-hugo new --kind ctf <ctf_name>
-hugo new <ctf_name>/<writeup_name>.md
 # test hugo site locally:
 hugo server
 # might need this sometimes:
